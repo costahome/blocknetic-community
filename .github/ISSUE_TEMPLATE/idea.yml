@@ -1,0 +1,17 @@
+name: An idea
+description: A part, world, puzzle or change you would like
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Please leave out children's names, ages and photos.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it let you build or do?
